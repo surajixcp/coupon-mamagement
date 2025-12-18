@@ -1,0 +1,7 @@
+{
+  "name": "Dine & Save - Coupon Manager",
+  "description": "A premium restaurant coupon booking app featuring liquid glass UI, secure authentication, and QR redemption flows.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
